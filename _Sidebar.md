@@ -19,10 +19,13 @@
             </summary>
             <ul class="list-style-none mx-4 px-1">
                 <li class="my-2" style="padding-left: 24px;">
-                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../../wiki#xunitfluently">xUnit.Fluently</a>
+                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/mwpowellhtx/Xunit.Fluently/wiki#about-xunitfluently">About xUnit.Fluently.net</a>
                 </li>
                 <li class="my-2" style="padding-left: 36px;">
-                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../../wiki#section">Section</a>
+                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/mwpowellhtx/Xunit.Fluently/wiki#project-goals">Project goals</a>
+                </li>
+                <li class="my-2" style="padding-left: 36px;">
+                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/mwpowellhtx/Xunit.Fluently/wiki#gaps-concerns-and-pull-requests">Gaps, concerns and pull requests</a>
                 </li>
             </ul>
         </details>
