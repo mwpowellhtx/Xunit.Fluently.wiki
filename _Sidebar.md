@@ -13,19 +13,19 @@
                         </svg>
                     </div>
                     <span data-view-component="true" class="Truncate">
-                        <a href="../../wiki" data-view-component="true" class="Truncate-text text-bold py-1">Home</a>
+                        <a href="../wiki" data-view-component="true" class="Truncate-text text-bold py-1">Home</a>
                     </span>
                 </div>
             </summary>
             <ul class="list-style-none mx-4 px-1">
                 <li class="my-2" style="padding-left: 24px;">
-                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../../wiki#about-xunitfluentlynet">About xUnit.Fluently.net</a>
+                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../wiki#about-xunitfluentlynet">About xUnit.Fluently.net</a>
                 </li>
                 <li class="my-2" style="padding-left: 36px;">
-                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../../wiki#project-goals">Project goals</a>
+                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../wiki#project-goals">Project goals</a>
                 </li>
                 <li class="my-2" style="padding-left: 36px;">
-                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../../wiki#gaps-concerns-and-pull-requests">Gaps, concerns and pull requests</a>
+                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../wiki#gaps-concerns-and-pull-requests">Gaps, concerns and pull requests</a>
                 </li>
             </ul>
         </details>
@@ -44,16 +44,16 @@
                         </svg>
                     </div>
                     <span data-view-component="true" class="Truncate">
-                        <a href="../../wiki/Roadmap" data-view-component="true" class="Truncate-text text-bold py-1">Roadmap</a>
+                        <a href="../wiki/Roadmap" data-view-component="true" class="Truncate-text text-bold py-1">Roadmap</a>
                     </span>
                 </div>
             </summary>
             <ul class="list-style-none mx-4 px-1">
                 <li class="my-2" style="padding-left: 24px;">
-                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../../wiki/Roadmap#roadmap">Roadmap</a>
+                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../wiki/Roadmap#roadmap">Roadmap</a>
                 </li>
                 <li class="my-2" style="padding-left: 36px;">
-                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../../wiki/Roadmap#recent-accomplishments">Recent accomplishments</a>
+                    <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="../wiki/Roadmap#recent-accomplishments">Recent accomplishments</a>
                 </li>
             </ul>
         </details>
